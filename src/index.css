@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap');
+
+@theme {
+  --font-syne: "Syne", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+  
+  --color-primary: #1a1a2e;
+  --color-accent: #e94560;
+  --color-accent2: #f5a623;
+  --color-bg: #f7f5f0;
+  --color-card: #ffffff;
+  --color-muted: #6b6b80;
+  --color-border: #e0ddd5;
+  --color-success: #2ecc71;
+  --color-danger: #e94560;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-bg text-primary;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-syne;
+  }
+}
